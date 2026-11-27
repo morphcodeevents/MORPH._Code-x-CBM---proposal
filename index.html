@@ -12,6 +12,21 @@ body{overflow:hidden}.deck{width:100vw;height:100vh;display:flex;align-items:cen
 .cbm-mark{display:flex;align-items:flex-end;position:relative;color:var(--red);font-weight:800;font-size:clamp(30px,4vw,60px);letter-spacing:-.09em;line-height:.8}.cbm-mark i{position:absolute;width:38px;height:38px;right:-31px;top:-19px;border-radius:50%;background:radial-gradient(circle at 50% 10%,var(--yellow) 0 3px,transparent 3.5px),radial-gradient(circle at 78% 24%,var(--orange) 0 3px,transparent 3.5px),radial-gradient(circle at 88% 55%,var(--red) 0 3px,transparent 3.5px),radial-gradient(circle at 68% 82%,var(--yellow) 0 3px,transparent 3.5px),radial-gradient(circle at 34% 88%,var(--red) 0 3px,transparent 3.5px),radial-gradient(circle at 13% 57%,var(--orange) 0 3px,transparent 3.5px),radial-gradient(circle at 24% 26%,var(--red) 0 3px,transparent 3.5px)}
 .cbm-mark.small{font-size:34px}.cbm-mark.small i{width:25px;height:25px;right:-21px;top:-12px;background-size:100% 100%}.cbm-mark.mini{font-size:23px}.cbm-mark.mini i{width:17px;height:17px;right:-14px;top:-8px;background-size:100% 100%}
 .eyebrow{font-size:clamp(9px,.8vw,13px);font-weight:700;letter-spacing:.17em;color:var(--muted)}
+
+.cover .cover-main{max-width:57%;margin:5vh 0 auto}
+.cover-index{position:absolute;z-index:3;right:6.5%;top:24%;width:31%;padding:2.1% 2.2%;border-left:2px solid var(--red);background:rgba(255,254,250,.82)}
+.index-heading{font-size:clamp(9px,.78vw,12px);font-weight:800;letter-spacing:.17em;color:var(--red);margin-bottom:1.1em}
+.index-item{display:grid;grid-template-columns:2.2em 1fr;column-gap:.55em;align-items:baseline;padding:.55em 0;border-bottom:1px solid var(--line);font-size:clamp(10px,.9vw,14px);line-height:1.2}
+.index-item>span:first-child{font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+.index-item>span:nth-child(2){font-weight:700;color:var(--ink)}
+.index-item small{grid-column:2;color:var(--muted);font-size:.78em;margin-top:.18em}
+.cover-controls{position:relative;z-index:4;display:flex;align-items:center;gap:1.3em;margin:0 0 3.5%;flex-wrap:wrap}
+.cover-controls button{background:var(--red);border:0;border-radius:3px;color:white;font-weight:800;letter-spacing:.09em;font-size:clamp(10px,.85vw,13px);padding:1em 1.35em;cursor:pointer;box-shadow:0 5px 16px #a9141a30}
+.cover-controls button:hover{background:var(--red-dark)}
+.cover-controls button span{margin-left:1.1em;color:var(--yellow)}
+.cover-shortcuts{font-size:clamp(9px,.75vw,12px);color:var(--muted);display:flex;gap:.6em;align-items:center;flex-wrap:wrap}
+.cover-shortcuts b{color:var(--ink);background:#eee8df;border:1px solid #ded5c9;padding:.25em .45em;border-radius:3px}
+.cover-shortcuts i{height:1em;border-left:1px solid var(--line);margin:0 .25em}
 .cover-main{position:relative;z-index:2;margin:auto 0;max-width:75%}.cover-kicker{font-size:clamp(12px,1vw,16px);font-weight:700;letter-spacing:.2em;color:var(--red);margin-bottom:2.3%}
 h1{font-size:clamp(42px,5.2vw,82px);line-height:1.04;letter-spacing:-.045em;font-weight:750;margin:0;color:var(--ink)}
 .cover-rule{width:82px;height:6px;background:var(--red);margin:3.2% 0 2.2%}.cover-sub{font-size:clamp(16px,1.55vw,24px);line-height:1.45;color:#5e5851;max-width:650px;margin:0}
@@ -31,8 +46,41 @@ h1{font-size:clamp(42px,5.2vw,82px);line-height:1.04;letter-spacing:-.045em;font
 .controls{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:rgba(25,25,25,.88);padding:8px 12px;border-radius:30px;color:white;z-index:20;font:12px Arial;box-shadow:0 4px 20px #0003}
 .controls button{border:0;background:transparent;color:white;font-size:18px;cursor:pointer;padding:2px 8px}.controls button:hover{color:var(--yellow)}.controls .count{min-width:58px;text-align:center;font-variant-numeric:tabular-nums}.progress{position:fixed;left:0;bottom:0;height:3px;background:var(--red);z-index:30;width:0;transition:width .2s}
 .hint{position:fixed;right:20px;bottom:20px;color:#ffffff80;font:11px Arial;z-index:10}
-@media(max-width:700px){.slide{padding:5% 6%}.content-slide{padding:4% 5% 3%}.body-content{font-size:clamp(10px,1.6vw,14px)}.slide-body h2{font-size:clamp(22px,3.5vw,32px)}.section-content{gap:2%}.section-number{font-size:18vw}.section-copy{max-width:75%}.header-brand{gap:20px}}
+@media(max-width:700px){.cover-main{max-width:100%;margin:3vh 0 1vh}.cover-index{position:relative;top:auto;right:auto;width:100%;margin:0 0 1.5vh;padding:1.5% 2%}.cover-controls{margin:0 0 1vh}.cover{overflow-y:auto}.slide{padding:5% 6%}.content-slide{padding:4% 5% 3%}.body-content{font-size:clamp(10px,1.6vw,14px)}.slide-body h2{font-size:clamp(22px,3.5vw,32px)}.section-content{gap:2%}.section-number{font-size:18vw}.section-copy{max-width:75%}.header-brand{gap:20px}}
 @media print{@page{size:13.333in 7.5in;margin:0}html,body{width:auto;height:auto;overflow:visible;background:white}.deck{display:block;width:auto;height:auto}.slide{display:flex!important;position:relative;width:13.333in;height:7.5in;page-break-after:always;break-after:page;box-shadow:none}.body-content{overflow:visible;max-height:none}.scroll-cue,.controls,.progress,.hint{display:none!important}}
+
+@media(min-width:701px){.cover .cover-main{max-width:57%;margin:5vh 0 auto}.cover-index{top:22%;right:6.5%;width:31%}.cover-controls{margin-top:auto;margin-bottom:2.5%}}
+@media(max-width:700px){.cover .cover-main{max-width:100%;margin:2vh 0 1vh}.cover-index{position:relative;top:auto;right:auto;width:100%;margin:0 0 1vh;padding:1.5% 2%}.cover-controls{margin:0 0 1vh}.cover{overflow-y:auto}}
+
+/* Welcome slide viewport correction */
+.cover{padding:3.2% 6.5% 4%;justify-content:flex-start}
+.cover-top{flex:0 0 auto;min-height:9%}
+.cover .cover-main{position:relative;z-index:2;max-width:56%;margin:3.2vh 0 0;flex:0 0 auto}
+.cover .cover-main h1{font-size:clamp(34px,3.65vw,49px);line-height:1.04;max-width:100%;letter-spacing:-.04em}
+.cover .cover-main .cover-kicker{margin-bottom:1.5%}
+.cover .cover-main .cover-rule{margin:2.2% 0 1.5%;height:5px}
+.cover .cover-main .cover-sub{font-size:clamp(13px,1.15vw,17px);max-width:88%;line-height:1.35}
+.cover-index{top:21%;right:6.5%;width:34%;padding:1.5% 1.8%}
+.cover-index .index-item{padding:.43em 0;font-size:clamp(10px,.82vw,13px)}
+.cover-index .index-heading{margin-bottom:.7em}
+.cover-controls{position:absolute;left:6.5%;bottom:8.2%;margin:0;gap:1em}
+.cover-controls button{padding:.85em 1.2em}
+.cover-footer{position:absolute;left:6.5%;right:6.5%;bottom:2.5%;font-size:clamp(8px,.62vw,10px)}
+.cover .dot-field{right:7%;top:24%;height:54%}
+@media(max-width:900px){
+  .cover .cover-main{max-width:53%}
+  .cover .cover-main h1{font-size:clamp(30px,4vw,40px)}
+  .cover-index{width:37%;right:5%}
+  .cover-controls{left:6%;bottom:8%}
+}
+@media(max-width:700px){
+  .cover{overflow-y:auto;padding:5% 6% 16%}
+  .cover .cover-main{max-width:100%;margin:2vh 0 2vh}
+  .cover .cover-main h1{font-size:clamp(30px,7vw,42px)}
+  .cover-index{position:relative;top:auto;right:auto;width:100%;margin:0 0 2vh;padding:3% 4%}
+  .cover-controls{position:relative;left:auto;bottom:auto;margin:0 0 2vh;align-items:flex-start;flex-direction:column}
+  .cover-footer{position:relative;left:auto;right:auto;bottom:auto;margin-top:1vh}
+}
 </style></head><body>
 <div class="deck" id="deck">
 
@@ -43,6 +91,19 @@ h1{font-size:clamp(42px,5.2vw,82px);line-height:1.04;letter-spacing:-.045em;font
     <h1>Brand, Communication<br>&amp; Individual Fundraising<br>Strategy</h1>
     <div class="cover-rule"></div>
     <p class="cover-sub">A strategic roadmap for a stronger, more coherent brand and communication ecosystem.</p>
+  </div>
+  <aside class="cover-index">
+    <div class="index-heading">PRESENTATION INDEX</div>
+    <div class="index-item"><span>01</span><span>The Diagnosis</span><small>Slides 01–08</small></div>
+    <div class="index-item"><span>02</span><span>The Strategic Opportunity</span><small>Slides 09–15</small></div>
+    <div class="index-item"><span>03</span><span>Connecting Communication to Growth</span><small>Slide 16</small></div>
+    <div class="index-item"><span>04</span><span>Building the Communication System</span><small>Slides 17–20</small></div>
+    <div class="index-item"><span>05</span><span>Campaigns &amp; Participation</span><small>Slides 21–22</small></div>
+    <div class="index-item"><span>06</span><span>From Participation to Fundraising</span><small>Slides 23–34</small></div>
+  </aside>
+  <div class="cover-controls">
+    <button id="startPresentation" type="button">ENTER FULL SCREEN <span>↗</span></button>
+    <div class="cover-shortcuts"><b>← / →</b> Navigate slides <i></i> <b>F</b> Toggle full screen</div>
   </div>
   <div class="cover-footer"><span>MORPH._Code</span><span>2026</span></div>
   <div class="dot-field"></div>
@@ -927,8 +988,8 @@ h1{font-size:clamp(42px,5.2vw,82px);line-height:1.04;letter-spacing:-.045em;font
 
 </div>
 <div class="controls">
-<button id="prev" aria-label="Previous slide">‹</button><span class="count" id="count">1 / 41</span><button id="next" aria-label="Next slide">›</button>
-</div><div class="progress" id="progress"></div><div class="hint">← → navigate · F fullscreen · Home / End</div>
+<button id="prev" aria-label="Previous slide">‹</button><span class="count" id="count">1 / 41</span><button id="next" aria-label="Next slide">›</button><button id="fullscreen" aria-label="Enter full screen" title="Enter full screen">⛶</button>
+</div><div class="progress" id="progress"></div><div class="hint">Click ENTER FULL SCREEN to fit the deck · ← / → navigate · F toggle full screen</div>
 <script>
 const slides=[...document.querySelectorAll('.slide')];let current=0;
 const count=document.getElementById('count'),progress=document.getElementById('progress');
@@ -944,6 +1005,11 @@ function updateScrollCue(slide){
 function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));count.textContent=(current+1)+' / '+slides.length;progress.style.width=((current+1)/slides.length*100)+'%';document.title=slides[current].dataset.label+' — CBM India Trust';requestAnimationFrame(()=>updateScrollCue(slides[current]));}
 function next(){show(current+1)}function prev(){show(current-1)}
 document.getElementById('next').addEventListener('click',next);document.getElementById('prev').addEventListener('click',prev);
+async function enterFullscreen(){try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen();}}catch(e){}}
+async function toggleFullscreen(){try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen();}else{await document.exitFullscreen();}}catch(e){}}
+document.getElementById('fullscreen').addEventListener('click',toggleFullscreen);
+document.getElementById('startPresentation').addEventListener('click',async()=>{await enterFullscreen();show(0);});
+document.addEventListener('fullscreenchange',()=>{const b=document.getElementById('fullscreen');b.textContent=document.fullscreenElement?'⛶':'⛶';b.title=document.fullscreenElement?'Exit full screen':'Enter full screen';});
 document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();next()}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();prev()}else if(e.key==='Home'){show(0)}else if(e.key==='End'){show(slides.length-1)}else if(e.key.toLowerCase()==='f'){if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.()}});
 let startX=null;document.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});document.addEventListener('touchend',e=>{if(startX===null)return;let dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>60)(dx<0?next:prev)();startX=null},{passive:true});
 show(0);window.addEventListener('resize',()=>updateScrollCue(slides[current]));
